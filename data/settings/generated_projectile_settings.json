@@ -5478,7 +5478,7 @@
                     }
                 },
                 {
-                    "type": "ProjectileType_Cyborg_FusionAssaultGun",
+                    "type": "ProjectileType_Illuminate_CrescentOverseer_Mortar",
                     "name_upper": 0,
                     "name_cased": 0,
                     "short_name": 4056765033,
@@ -5553,7 +5553,7 @@
                     }
                 },
                 {
-                    "type": "ProjectileType_Cyborg_FusionAssaultGun_MK3",
+                    "type": "ProjectileType_Illuminate_CrescentOverseer_ChargeGun",
                     "name_upper": 0,
                     "name_cased": 0,
                     "short_name": 4056765033,
@@ -8028,7 +8028,7 @@
                     }
                 },
                 {
-                    "type": "ProjectileType_Cyborg_FusionCarbine",
+                    "type": "ProjectileType_Illuminate_ObtruderWeapon_BeamProjectile",
                     "name_upper": 0,
                     "name_cased": 0,
                     "short_name": 4056765033,
@@ -27069,13 +27069,13 @@
                 },
                 {
                     "id": 49,
-                    "name": "ProjectileType_Cyborg_FusionAssaultGun",
+                    "name": "ProjectileType_Illuminate_CrescentOverseer_Mortar",
                     "_idx": 73,
                     "_hex_id": "0x49"
                 },
                 {
                     "id": 286,
-                    "name": "ProjectileType_Cyborg_FusionAssaultGun_MK3",
+                    "name": "ProjectileType_Illuminate_CrescentOverseer_ChargeGun",
                     "_idx": 74,
                     "_hex_id": "0x4a"
                 },
@@ -27273,7 +27273,7 @@
                 },
                 {
                     "id": 279,
-                    "name": "ProjectileType_Cyborg_FusionCarbine",
+                    "name": "ProjectileType_Illuminate_ObtruderWeapon_BeamProjectile",
                     "_idx": 107,
                     "_hex_id": "0x6b"
                 },

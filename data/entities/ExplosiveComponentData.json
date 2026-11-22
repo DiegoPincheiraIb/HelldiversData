@@ -9128,7 +9128,7 @@
                 "unknown_018": 0,
                 "impact_distance": 3.0,
                 "impact_airburst_distance": 0.5,
-                "explosion_type": "ExplosionType_Bot_HighExplosiveGrenade",
+                "explosion_type": "ExplosionType_Illuminate_ElevatedOverseer_HighExplosiveGrenade",
                 "impact_explosion_type": "ExplosionType_None",
                 "on_exploded_sound": 0,
                 "on_status_effect_done_sound": 0,

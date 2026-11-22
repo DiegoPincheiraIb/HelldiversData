@@ -13735,7 +13735,7 @@
             {
                 "unique_id": "13887409129757878736",
                 "uid_name": "13887409129757878736",
-                "projectile_type": "ProjectileType_Cyborg_FusionCarbine",
+                "projectile_type": "ProjectileType_Illuminate_ObtruderWeapon_BeamProjectile",
                 "rpm": {
                     "x": 0.0,
                     "y": 200.0,
@@ -13934,7 +13934,7 @@
             {
                 "unique_id": "2001439659095864946",
                 "uid_name": "IlluminateEnemyType_OverseerQuantumStaff_MK3",
-                "projectile_type": "ProjectileType_Cyborg_FusionCarbine",
+                "projectile_type": "ProjectileType_Illuminate_ObtruderWeapon_BeamProjectile",
                 "rpm": {
                     "x": 325.0,
                     "y": 325.0,
@@ -14133,7 +14133,7 @@
             {
                 "unique_id": "8093921451952391158",
                 "uid_name": "IlluminateEnemyType_CrescentOverseer_Mortar",
-                "projectile_type": "ProjectileType_Cyborg_FusionAssaultGun",
+                "projectile_type": "ProjectileType_Illuminate_CrescentOverseer_Mortar",
                 "rpm": {
                     "x": 0.0,
                     "y": 1500.0,
@@ -14332,7 +14332,7 @@
             {
                 "unique_id": "2388896656612615925",
                 "uid_name": "IlluminateEnemyType_CrescentOverseer_ChargeGun",
-                "projectile_type": "ProjectileType_Cyborg_FusionAssaultGun_MK3",
+                "projectile_type": "ProjectileType_Illuminate_CrescentOverseer_ChargeGun",
                 "rpm": {
                     "x": 0.0,
                     "y": 1500.0,
@@ -14730,7 +14730,7 @@
             {
                 "unique_id": "13944299464752454872",
                 "uid_name": "13944299464752454872",
-                "projectile_type": "ProjectileType_Cyborg_FusionCarbine",
+                "projectile_type": "ProjectileType_Illuminate_ObtruderWeapon_BeamProjectile",
                 "rpm": {
                     "x": 0.0,
                     "y": 500.0,
@@ -15128,7 +15128,7 @@
             {
                 "unique_id": "934982603467911041",
                 "uid_name": "934982603467911041",
-                "projectile_type": "ProjectileType_Cyborg_FusionCarbine",
+                "projectile_type": "ProjectileType_Illuminate_ObtruderWeapon_BeamProjectile",
                 "rpm": {
                     "x": 0.0,
                     "y": 500.0,
@@ -15327,7 +15327,7 @@
             {
                 "unique_id": "1837586638104944508",
                 "uid_name": "IlluminateEnemyType_Obtruder_Weapon",
-                "projectile_type": "ProjectileType_Cyborg_FusionCarbine",
+                "projectile_type": "ProjectileType_Illuminate_ObtruderWeapon_BeamProjectile",
                 "rpm": {
                     "x": 0.0,
                     "y": 500.0,

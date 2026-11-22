@@ -5,41 +5,41 @@
     "10845250369047350884": {
         "name": "PrimaryWeaponType_StandardLiberator"
     },
-    "12100643055971655455": {
-        "name": "PrimaryWeaponType_LiberatorCarbine"
+    "4885016034561106550": {
+        "name": "PrimaryWeaponType_LiberatorPenetrator"
     },
     "14942687850090605537": {
         "name": "PrimaryWeaponType_LiberatorConcussive"
     },
-    "4885016034561106550": {
-        "name": "PrimaryWeaponType_LiberatorPenetrator"
+    "6912088101323449320": {
+        "name": "PrimaryWeaponType_Adjudicator"
     },
-    "13261220132843116788": {
-        "name": "PrimaryWeaponType_LiberatorLegacy"
+    "14845617694460717074": {
+        "name": "PrimaryWeaponType_Tenderizer"
+    },
+    "12100643055971655455": {
+        "name": "PrimaryWeaponType_LiberatorCarbine"
     },
     "14840077516977962372": {
         "name": "PrimaryWeaponType_StA52"
     },
+    "13558475039457634667":{
+        "name": "PrimaryWeaponType_PacifierRifle"
+    },
     "5601762105466289171": {
         "name": "PrimaryWeaponType_AssaultRifleMA5C"
     },
-    "9675404802175538082": {
-        "name": "PrimaryWeaponType_Sickle"
+    "9526594500243002157": {
+        "name": "PrimaryWeaponType_Coyote"
     },
-    "2877271129141764950": {
-        "name": "PrimaryWeaponType_Scythe"
+    "12201875276601049603": {
+        "name": "PrimaryWeaponType_OneTwo_Rifle"
     },
-    "9093125700741019976": {
-        "name": "PrimaryWeaponType_Shear"
+    "201944147320653301": {
+        "name": "PrimaryWeaponType_OneTwo_GrenadeUnderbarrel"
     },
-    "2980234130573201393": {
-        "name": "PrimaryWeaponType_DoubleEdgeSickle"
-    },
-    "4361428863637469552": {
-        "name": "PrimaryWeaponType_Trident"
-    },
-    "6912088101323449320": {
-        "name": "PrimaryWeaponType_Adjudicator"
+    "8110598756017148880": {
+        "name": "PrimaryWeaponType_Suppressor"
     },
     "12153278833391482546": {
         "name": "PrimaryWeaponType_Arbitrator"
@@ -47,47 +47,40 @@
     "13385271715385004853": {
         "name": "PrimaryWeaponType_Arbitrator_Underslung"
     },
-    "31037231052968958": {
-        "name": "PrimaryWeaponType_Evictor"
+    "13261220132843116788": {
+        "name": "PrimaryWeaponType_LiberatorLegacy"
     },
-    "6826025955225526457": {
-        "name": "PrimaryWeaponType_SprayAndPrayBreaker"
-    },
-    "17623191861664038783": {
-        "name": "PrimaryWeaponType_ExplodingCrossbow"
-    },
-    "535319041333920260": {
-        "name": "PrimaryWeaponType_ArcShotgun"
-    },
-    "17196401230144941076": {
-        "name": "PrimaryWeaponType_Scorcher"
-    },
-    "421324886246020354": {
-        "name": "PrimaryWeaponType_PlasmaPunisher"
-    },
-    "18102809172282470538": {
-        "name": "PrimaryWeaponType_Purifier"
-    },
-    "3460488074252222302": {
-        "name": "PrimaryWeaponType_PlasmaSniper"
-    },
-    "14845617694460717074": {
-        "name": "PrimaryWeaponType_Tenderizer"
-    },
+
     "281046277510948131": {
         "name": "PrimaryWeaponType_StandardDiligence"
     },
     "5510267968365085927": {
         "name": "PrimaryWeaponType_CounterSniperDiligence"
     },
+    "8896268509512551590": {
+        "name": "PrimaryWeaponType_Constitution"
+    },
+    "16634382492500136054": {
+        "name": "PrimaryWeaponType_Deadeye"
+    },
+    "1117846648694268261": {
+        "name": "PrimaryWeaponType_Amendment"
+    },
+    "17308323378831780460": {
+        "name": "PrimaryWeaponType_Censor"
+    },
+    "16535356726426036192": {
+        "name": "PrimaryWeaponType_Hyena"
+    },
+    "1926414056943231889": {
+        "name": "PrimaryWeaponType_HotShot_MarksmanRifle"
+    },
+    "4752105698603780953": {
+        "name": "PrimaryWeaponType_Sightliner"
+    },
+
     "10768610637301609307": {
         "name": "PrimaryWeaponType_Knight"
-    },
-    "9526594500243002157": {
-        "name": "PrimaryWeaponType_Coyote"
-    },
-    "10717884433990741653":{
-        "name": "PrimaryWeaponType_Reprimand"
     },
     "5641428405267160100":{
         "name": "PrimaryWeaponType_Defender"
@@ -95,8 +88,14 @@
     "578623101395158887":{
         "name": "PrimaryWeaponType_Pummeler"
     },
+    "10717884433990741653":{
+        "name": "PrimaryWeaponType_Reprimand"
+    },
     "5450511615252257986":{
         "name": "PrimaryWeaponType_StA11"
+    },
+    "13722729806569931406": {
+        "name": "PrimaryWeaponType_M7SSMG"
     },
     "9957594915860537321":{
         "name": "PrimaryWeaponType_Stoker"
@@ -104,15 +103,10 @@
     "11037037794164389181":{
         "name": "PrimaryWeaponType_Stoker_Underbarrel"
     },
-    "13722729806569931406": {
-        "name": "PrimaryWeaponType_M7SSMG"
-    },
     "1760530725124205338": {
         "name": "PrimaryWeaponType_Gallant"
     },
-    "14438355057613758791": {
-        "name": "PrimaryWeaponType_LaserSMG_Sai"
-    },
+
     "4749824949454633632":{
         "name": "PrimaryWeaponType_Punisher"
     },
@@ -143,47 +137,58 @@
     "13918995818598980231":{
         "name": "PrimaryWeaponType_IncendiaryBreaker"
     },
+    "6826025955225526457": {
+        "name": "PrimaryWeaponType_SprayAndPrayBreaker"
+    },
     "10660805200074987205":{
         "name": "PrimaryWeaponType_NailspitterBreaker"
     },
     "7323248696802770694":{
         "name": "PrimaryWeaponType_BugbiterBreaker"
     },
-    "13558475039457634667":{
-        "name": "PrimaryWeaponType_PacifierRifle"
-    },
-    "8896268509512551590": {
-        "name": "PrimaryWeaponType_Constitution"
-    },
-    "16634382492500136054": {
-        "name": "PrimaryWeaponType_Deadeye"
-    },
+
     "13164006426448262783": {
         "name": "PrimaryWeaponType_Eruptor"
     },
-    "1117846648694268261": {
-        "name": "PrimaryWeaponType_Amendment"
+    "17623191861664038783": {
+        "name": "PrimaryWeaponType_ExplodingCrossbow"
     },
-    "4752105698603780953": {
-        "name": "PrimaryWeaponType_Sightliner"
+    "31037231052968958": {
+        "name": "PrimaryWeaponType_Evictor"
     },
-    "16535356726426036192": {
-        "name": "PrimaryWeaponType_Hyena"
+
+    "14438355057613758791": {
+        "name": "PrimaryWeaponType_LaserSMG_Sai"
     },
-    "17308323378831780460": {
-        "name": "PrimaryWeaponType_Censor"
+    "9675404802175538082": {
+        "name": "PrimaryWeaponType_Sickle"
     },
-    "1926414056943231889": {
-        "name": "PrimaryWeaponType_HotShot_MarksmanRifle"
+    "2877271129141764950": {
+        "name": "PrimaryWeaponType_Scythe"
     },
-    "8110598756017148880": {
-        "name": "PrimaryWeaponType_Suppressor"
+    "9093125700741019976": {
+        "name": "PrimaryWeaponType_Shear"
     },
-    "12201875276601049603": {
-        "name": "PrimaryWeaponType_OneTwo_Rifle"
+    "2980234130573201393": {
+        "name": "PrimaryWeaponType_DoubleEdgeSickle"
     },
-    "201944147320653301": {
-        "name": "PrimaryWeaponType_OneTwo_GrenadeUnderbarrel"
+    "4361428863637469552": {
+        "name": "PrimaryWeaponType_Trident"
+    },
+    "535319041333920260": {
+        "name": "PrimaryWeaponType_ArcShotgun"
+    },
+    "421324886246020354": {
+        "name": "PrimaryWeaponType_PlasmaPunisher"
+    },
+    "17196401230144941076": {
+        "name": "PrimaryWeaponType_Scorcher"
+    },
+    "18102809172282470538": {
+        "name": "PrimaryWeaponType_Purifier"
+    },
+    "3460488074252222302": {
+        "name": "PrimaryWeaponType_PlasmaSniper"
     },
     "9291384900638350902": {
         "name": "PrimaryWeaponType_Dominator"
@@ -194,6 +199,7 @@
     "5742363029208942635": {
         "name": "PrimaryWeaponType_Torcher"
     },
+
     "424716889947522210":{
         "name": "SecondaryWeaponType_Peacemaker"
     },
@@ -333,7 +339,10 @@
         "name": "SupportWeaponType_RecoillessRifle"
     },
     "1945762457460294290": {
-        "name": "SupportWeaponType_RecoillessRifle_Backpack"
+        "name": "SupportBackpackType_RecoillessRifle_Backpack"
+    },
+    "10871626090290489728": {
+        "name": "SupportBackpackType_RecoillessRifle_Backpack_MK2"
     },
     "11201896471107657063": {
         "name": "SupportWeaponType_C4Explosives"
@@ -352,6 +361,9 @@
     },
     "2714034314705433838": {
         "name": "SupportWeaponType_SpearLauncher"
+    },
+    "1892395315508858535": {
+        "name": "SupportWeaponType_SpearLauncher_Projectile"
     },
     "10287068634025973658": {
         "name": "SupportWeaponType_SpearLauncher_Backpack"
@@ -413,8 +425,14 @@
     "4874456896233937276": {
         "name": "SupportWeaponType_Maxigun"
     },
+    "391216982669554238": {
+        "name": "SupportBackpackType_MaxigunBackpack"
+    },
     "8694225878611593109": {
         "name": "SupportWeaponType_Cremator"
+    },
+    "4894036464529596640": {
+        "name": "SupportBackpackType_CrematorBackpack"
     },
     "9854668298113416351": {
         "name": "SupportWeaponType_BFGrenadeLauncher"
@@ -431,14 +449,8 @@
     "13784670920243131812": {
         "name": "SupportWeaponType_DefoliationTool"
     },
-    "391216982669554238": {
-        "name": "SupportBackpackType_MaxigunBackpack"
-    },
     "13495904577777136893": {
         "name": "SupportBackpackType_BFGrenadeLauncherBackpack"
-    },
-    "4894036464529596640": {
-        "name": "SupportBackpackType_CrematorBackpack"
     },
     "518600486455451088": {
         "name": "SupportBackpackType_DarkFluidJumppack"
@@ -463,9 +475,6 @@
     },
     "10844335154607830587": {
         "name": "SupportBackpackType_BallisticShield"
-    },
-    "10871626090290489728": {
-        "name": "SupportBackpackType_RecoillessRifleBackpack"
     },
     "114072341195801864": {
         "name": "SupportBackpackType_BulletDrone_Drone_MK2"
@@ -839,6 +848,21 @@
     "3037497317565530440": {
         "name": "EagleBombardmentType_EagleFlyBy"
     },
+    "18223572581977941174": {
+        "name": "EagleBombardmentType_Cannon"
+    },
+    "1048253586034524965": {
+        "name": "EagleBombardmentType_110mmRocketPods_Left"
+    },
+    "5216613704205457395": {
+        "name": "EagleBombardmentType_110mmRocketPods_Right"
+    },
+    "14855805920191068159": {
+        "name": "EagleBombardmentType_Rocket_NoPackage"
+    },
+    "16983968416304026806": {
+        "name": "EagleBombardmentType_Missile"
+    },
     "12101561451675752456": {
         "name": "MeleeWeaponType_Unk1"
     },
@@ -908,11 +932,20 @@
     "11178286357330019118": {
         "name": "VehicleType_Supply_FRV"
     },
+    "5617149288754513915": {
+        "name": "VehicleType_Supply_FRV_ARSentry"
+    },
+    "11422082462834485122": {
+        "name": "VehicleType_Supply_FRV_SupplyBox"
+    },
     "3280238888919072741": {
         "name": "VehicleType_Incinerator_FRV"
     },
     "4920324387701779176": {
         "name": "VehicleType_Incinerator_FRV_Flamethrower"
+    },
+    "17987303999999823878": {
+        "name": "VehicleType_Incinerator_FRV_Fuel"
     },
     "1605323339894850998": {
         "name": "VehicleType_Bastion"
@@ -949,6 +982,12 @@
     },
     "4181046937756232139": {
         "name": "VehicleType_MaelstromTank_SmokeGrenadeLauncher"
+    },
+    "14081448954912365533": {
+        "name": "VehicleType_MaelstromTank_TargetDesignator"
+    },
+    "10015863766813883629": {
+        "name": "VehicleType_MaelstromTank_VerticalMissileLauncher"
     },
     "10102631721084298887": {
         "name": "VehicleType_APC"
@@ -1103,8 +1142,6 @@
     "14731312854664874139": {
         "name": "BugEnemyType_NursingSpewer"
     },
-
-
     "10811815200209238698": {
         "name": "BugEnemyType_Dragonroach"
     },
@@ -1291,18 +1328,6 @@
     "368223792538398003": {
         "name": "BugEnemyType_Noxious_Spewer_Vomit"
     },
-    "9137331974793918131": {
-        "name": "BotEnemyType_Trooper"
-    },
-    "12706617161845284909": {
-        "name": "BotEnemyType_Trooper"
-    },
-    "8883573249939290241": {
-        "name": "BotEnemyType_Trooper"
-    },
-    "12562787704342269592": {
-        "name": "BotEnemyType_Trooper"
-    },
     "5909160229139284606": {
         "name": "BotEnemyType_Trooper_JetBrigade"
     },
@@ -1312,11 +1337,47 @@
     "18129582262547983427": {
         "name": "BotEnemyType_Trooper"
     },
-    "2701456486977900736": {
-        "name": "BotEnemyType_Trooper"
+    "8883573249939290241": {
+        "name": "BotEnemyType_Trooper_MK2"
     },
     "4618830856548850870": {
-        "name": "BotEnemyType_Trooper"
+        "name": "BotEnemyType_Trooper_MK3"
+    },
+    "9137331974793918131": {
+        "name": "BotEnemyType_Trooper_MK4"
+    },
+    "12562787704342269592": {
+        "name": "BotEnemyType_Trooper_MK5"
+    },
+    "2701456486977900736": {
+        "name": "BotEnemyType_Trooper_IncendiaryCorps_Shotgun"
+    },
+    "15621795958426619957": {
+        "name": "BotEnemyType_Brawler"
+    },
+    "12041129896721693842": {
+        "name": "BotEnemyType_Commissar"
+    },
+    "7258218216136199873": {
+        "name": "BotEnemyType_Raider"
+    },
+    "767968035755763": {
+        "name": "BotEnemyType_Marauder"
+    },
+    "3517035000518974420": {
+        "name": "BotEnemyType_Scout_Raider"
+    },
+    "3031503431338798614": {
+        "name": "BotEnemyType_Rocket_Raider"
+    },
+    "12706617161845284909": {
+        "name": "BotEnemyType_Rocket_Raider_MK2"
+    },
+    "13037131039069521275": {
+        "name": "BotEnemyType_MGRaider"
+    },
+    "4785987130142662424": {
+        "name": "BotEnemyType_MGRaider_Backpack"
     },
     "11481777918278298912": {
         "name": "BotEnemyType_BlasterTrooper_IncendiaryCorps"
@@ -1336,17 +1397,17 @@
     "7546486305997975964": {
         "name": "BotEnemyType_Trooper_LMG"
     },
-    "13597248039561415123": {
-        "name": "BotEnemyType_Trooper_SMG"
-    },
     "11047871594297831536": {
         "name": "BotEnemyType_Trooper_Flaregun"
     },
-    "6181282862825155101": {
-        "name": "BotEnemyType_Trooper_Flamethrower"
+    "13597248039561415123": {
+        "name": "BotEnemyType_Trooper_SMG"
     },
     "10320682320039145374": {
-        "name": "BotEnemyType_Trooper_Shotgun"
+        "name": "BotEnemyType_Trooper_Shotgun_Weapon"
+    },
+    "6181282862825155101": {
+        "name": "BotEnemyType_Trooper_Flamethrower"
     },
     "8192757692405735881": {
         "name": "BotEnemyType_Rocket_Raider_Cannon"
@@ -1385,7 +1446,7 @@
         "name": "BotEnemyType_MGDevastator_IncendiaryCorps_MachineGun"
     },
     "2101746773249017941": {
-        "name": "BotEnemyType_Devastator_Incendiary_MG_MK2"
+        "name": "BotEnemyType_HeavyDevastator_IncendiaryCorps_MachineGun"
     },
     "17970022205926771882": {
         "name": "BotEnemyType_Devastator_Shield"
@@ -1399,23 +1460,14 @@
     "3270354809248583475": {
         "name": "BotEnemyType_Gunship_Cannon"
     },
-    "10892987900330561893": {
-        "name": "BotEnemyType_Tank_HMG"
-    },
-    "3907162354404645355": {
-        "name": "BotEnemyType_Tank_Turret_LMG"
-    },
-    "10355039786464021751": {
-        "name": "BotEnemyType_Tank_Turret_Cannon"
-    },
     "13283381034644230080": {
         "name": "BotEnemyType_Tank_Turret_Cannon_MK3"
     },
     "5289274991058480552": {
-        "name": "BotEnemyType_Tank_Turret_Autocannons"
+        "name": "BotEnemyType_ShredderTank_Turret_HMG"
     },
     "6707034374626068020": {
-        "name": "BotEnemyType_Tank_Turret_Missiles"
+        "name": "BotEnemyType_BarragerTank_Turret_Missiles"
     },
     "12218137513893139416": {
         "name": "BotEnemyType_Automaton_HMG_Emplacement"
@@ -1447,8 +1499,11 @@
     "10358974322213239449": {
         "name": "BotEnemyType_Hulk_Flag"
     },
-    "13362656269347635116": {
+    "3527126521288270458": {
         "name": "BotEnemyType_FactoryStrider_Jammer"
+    },
+    "13362656269347635116": {
+        "name": "BotEnemyType_FactoryStrider_JammerEntity"
     },
     "14783244423755879381": {
         "name": "BotEnemyType_Command_Bunker_HMG"
@@ -1465,23 +1520,17 @@
     "14532928027407155276": {
         "name": "BotEnemyType_HighExplosiveGrenade_MK2"
     },
-    "7258218216136199873": {
-        "name": "BotEnemyType_Raider"
-    },
     "16610351617142216522": {
         "name": "BotEnemyType_Raider_IncendiaryCorps"
-    },
-    "15621795958426619957": {
-        "name": "BotEnemyType_Brawler"
     },
     "15382378127438146468": {
         "name": "BotEnemyType_Berserker_JetBrigade"
     },
-    "6116178405309884875": {
-        "name": "BotEnemyType_Berserker"
-    },
     "12008441084326179745": {
         "name": "BotEnemyType_Berserker"
+    },
+    "6116178405309884875": {
+        "name": "BotEnemyType_Berserker_MK2"
     },
     "13104279481307701677": {
         "name": "BotEnemyType_Berserker_IncendiaryCorps"
@@ -1549,6 +1598,9 @@
     "6336231432473988509": {
         "name": "BotEnemyType_Devastator_IncendiaryCorps"
     },
+    "11146770675064382806": {
+        "name": "BotEnemyType_Automaton_LightRocket"
+    },
     "10828817397904429935": {
         "name": "BotEnemyType_RocketDevastator"
     },
@@ -1576,23 +1628,11 @@
     "2404044106251363533": {
         "name": "BotEnemyType_Commissar_JetBrigade"
     },
-    "12041129896721693842": {
-        "name": "BotEnemyType_Commissar"
-    },
     "1971339432693544677": {
         "name": "BotEnemyType_Commissar_IncendiaryCorps"
     },
-    "3031503431338798614": {
-        "name": "BotEnemyType_RocketRaider"
-    },
-    "767968035755763": {
-        "name": "BotEnemyType_Marauder"
-    },
     "619301928082185734": {
         "name": "BotEnemyType_MGRaider_IncendiaryCorps"
-    },
-    "13037131039069521275": {
-        "name": "BotEnemyType_MGRaider"
     },
     "11841423120880866036": {
         "name": "BotEnemyType_MGRaider_JetBrigade"
@@ -1605,6 +1645,18 @@
     },
     "6041739005686103399": {
         "name": "BotEnemyType_AnnihilatorTank"
+    },
+    "3583430772214091149": {
+        "name": "BotEnemyType_AnnihilatorTank_MK2"
+    },
+    "10355039786464021751": {
+        "name": "BotEnemyType_AnnihilatorTank_HeavyCannon"
+    },
+    "3907162354404645355": {
+        "name": "BotEnemyType_AnnihilatorTank_LMG"
+    },
+    "10892987900330561893": {
+        "name": "BotEnemyType_AnnihilatorTank_HMG"
     },
     "14286719829563111324": {
         "name": "BotEnemyType_ShredderTank"
@@ -1628,7 +1680,7 @@
         "name": "BotEnemyType_FactoryStrider_LaserTurret"
     },
     "12383542358383909066": {
-        "name": "BotEnemyType_CannonTurret"
+        "name": "BotEnemyType_CannonTurret_MK2"
     },
     "18400802241877839954": {
         "name": "BotEnemyType_MortarEmplacement"
@@ -1678,6 +1730,9 @@
     "13557003672051169255": {
         "name": "BotEnemyType_CyborgVoxEngine"
     },
+    "3529631325243586025": {
+        "name": "BotEnemyType_CyborgVoxEngine_Rocket_Projectile"
+    },
     "6997370577610279074": {
         "name": "BotEnemyType_CyborgVoxEngineCannonTurret"
     },
@@ -1691,7 +1746,7 @@
         "name": "BotEnemyType_FusionBattery"
     },
     "12154768248238632812": {
-        "name": "BotEnemyType_Fabricator"
+        "name": "BotEnemyType_Gunship_Facility"
     },
     "17346053465930021216": {
         "name": "BotEnemyType_Fabricator"
@@ -1759,6 +1814,9 @@
     "6938491555126425632": {
         "name": "IlluminateEnemyType_ElevatedOverseer"
     },
+    "934982603467911041": {
+        "name": "IlluminateEnemyType_ElevatedOverseer_Rifle"
+    },
     "13988996217395781253": {
         "name": "IlluminateEnemyType_ElevatedOverseer_HEGrenade"
     },
@@ -1770,6 +1828,9 @@
     },
     "17664382055250362923": {
         "name": "IlluminateEnemyType_Watcher_ArcZapper"
+    },
+    "11133230925446715426": {
+        "name": "IlluminateEnemyType_Watcher_Crashed"
     },
     "7483912604024319283": {
         "name": "IlluminateEnemyType_Fleshmob"
@@ -1802,7 +1863,7 @@
         "name": "IlluminateEnemyType_Stingray"
     },
     "10313622237292913323": {
-        "name": "IlluminateEnemyType_StingrayHeavyFusionRepeater"
+        "name": "IlluminateEnemyType_Stingray_HeavyFusionRepeater"
     },
     "2358135177943625061": {
         "name": "IlluminateEnemyType_Veracitor"
@@ -1852,11 +1913,14 @@
     "17450606859370033415": {
         "name": "IlluminateEnemyType_Leviathan"
     },
+    "9779566877540351126": {
+        "name": "IlluminateEnemyType_Leviathan_MK2"
+    },
     "17408108687437120663": {
-        "name": "IlluminateEnemyType_Leviathan_Cannon_MK1"
+        "name": "IlluminateEnemyType_Leviathan_Cannon_Left"
     },
     "8848249281094032864": {
-        "name": "IlluminateEnemyType_Leviathan_Cannon_MK2"
+        "name": "IlluminateEnemyType_Leviathan_Cannon_Right"
     },
     "5635164431422178553": {
         "name": "IlluminateEnemyType_Leviathan_Cannon_MK3"
@@ -2200,41 +2264,8 @@
     "3969673985818503563": {
         "name": "SuperEarthType_ElectricDrill"
     },
-    "18223572581977941174": {
-        "name": "EagleBombardmentType_Cannon"
-    },
-    "1048253586034524965": {
-        "name": "EagleBombardmentType_110mmRocketPods_Left"
-    },
-    "5216613704205457395": {
-        "name": "EagleBombardmentType_110mmRocketPods_Right"
-    },
-    "14855805920191068159": {
-        "name": "EagleBombardmentType_Rocket_NoPackage"
-    },
-    "16983968416304026806": {
-        "name": "EagleBombardmentType_Missile"
-    },
-    "5617149288754513915": {
-        "name": "VehicleType_Supply_FRV_ARSentry"
-    },
-    "11422082462834485122": {
-        "name": "VehicleType_Supply_FRV_SupplyBox"
-    },
-    "17987303999999823878": {
-        "name": "VehicleType_Incinerator_FRV_Fuel"
-    },
-    "14081448954912365533": {
-        "name": "VehicleType_MaelstromTank_TargetDesignator"
-    },
-    "10015863766813883629": {
-        "name": "VehicleType_MaelstromTank_VerticalMissileLauncher"
-    },
     "1797246649011612926": {
         "name": "SuperEarthType_Pelican_ExtractCiviliansShuttle"
-    },
-    "4785987130142662424": {
-        "name": "BotEnemyType_MGRaider_Backpack"
     },
     "12112219792508466627": {
         "name": "BotEnemyType_ReinforcedScoutStrider_Rocket_Left"
@@ -2553,5 +2584,71 @@
     },
     "11639777217625439587": {
         "name": "AttachmentType_Muzzle_LaserSMG_Sai_Focus"
+    },
+    "8421469853701843786":  {
+        "name": "HivemindType_Illuminate_MK1"
+    },
+    "4119787788098417919":  {
+        "name": "HivemindType_Illuminate_MK2"
+    },
+    "4577499252883928066":  {
+        "name": "HivemindType_Illuminate_MK3"
+    },
+    "15734220103569014877": {
+        "name": "HivemindType_Illuminate_MK4"
+    },
+    "12993421683837798712": {
+        "name": "HivemindType_Illuminate_MK5"
+    },
+    "2678554217936754689":  {
+        "name": "HivemindType_Illuminate_MK6"
+    },
+    "9037877505857081793":  {
+        "name": "HivemindType_Illuminate_MK7"
+    },
+    "16173737029892384591": {
+        "name": "HivemindType_Automatons_MK1"
+    },
+    "3686600486986266946":  {
+        "name": "HivemindType_Automatons_MK2"
+    },
+    "92346607788498241":    {
+        "name": "HivemindType_Automatons_MK3"
+    },
+    "12768986400783294623": {
+        "name": "HivemindType_Automatons_MK4"
+    },
+    "11214776831578948095": {
+        "name": "HivemindType_Automatons_MK5"
+    },
+    "927830219166837893": {
+        "name": "HivemindType_Automatons_MK6"
+    },
+    "5808153078233765273":  {
+        "name": "HivemindType_Bugs_MK1"
+    },
+    "9562546443765914919":  {
+        "name": "HivemindType_Bugs_MK2"
+    },
+    "15219817908169296656": {
+        "name": "HivemindType_Bugs_MK3"
+    },
+    "4971254005476332729":  {
+        "name": "HivemindType_Bugs_MK4"
+    },
+    "15310831283362138511": {
+        "name": "HivemindType_Bugs_MK5"
+    },
+    "3379812594057386244":  {
+        "name": "HivemindType_Bugs_MK6"
+    },
+    "1035582494342310493":  {
+        "name": "HivemindType_Bugs_MK7"
+    },
+    "16295762643797911702": {
+        "name": "HivemindType_Bugs_MK8"
+    },
+    "9796372134785992837":  {
+        "name": "HivemindType_None"
     }
 }

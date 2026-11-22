@@ -5996,7 +5996,7 @@
                     "unknown_8C": 3
                 },
                 {
-                    "type": "EXPLOSION_TYPE_146",
+                    "type": "ExplosionType_Cyborg_VoxEngine_Death",
                     "damage_type": "DamageInfoType_Explosion_UltimatumGrenadePistol",
                     "fallback_damage_loc_name": 0,
                     "inner_radius": 2.0,
@@ -12304,7 +12304,7 @@
                     "unknown_8C": 3
                 },
                 {
-                    "type": "ExplosionType_Bot_HighExplosiveGrenade",
+                    "type": "ExplosionType_Illuminate_ElevatedOverseer_HighExplosiveGrenade",
                     "damage_type": "DMG_TYPE_426",
                     "fallback_damage_loc_name": 0,
                     "inner_radius": 3.0,
@@ -17472,7 +17472,7 @@
                 },
                 {
                     "id": 146,
-                    "name": "EXPLOSION_TYPE_146",
+                    "name": "ExplosionType_Cyborg_VoxEngine_Death",
                     "_idx": 153,
                     "_hex_id": "0x99"
                 },
@@ -18444,7 +18444,7 @@
                 },
                 {
                     "id": 364,
-                    "name": "ExplosionType_Bot_HighExplosiveGrenade",
+                    "name": "ExplosionType_Illuminate_ElevatedOverseer_HighExplosiveGrenade",
                     "_idx": 315,
                     "_hex_id": "0x13b"
                 },

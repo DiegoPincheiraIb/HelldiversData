@@ -16432,7 +16432,7 @@
                     ]
                 },
                 {
-                    "damage_info_type": "DMG_TYPE_476",
+                    "damage_info_type": "DamageInfoType_Explosion_Projectile_CyborgVoxEngine_Rockets",
                     "damage": [
                         250,
                         250
@@ -25969,7 +25969,7 @@
                 },
                 {
                     "id": 476,
-                    "name": "DMG_TYPE_476",
+                    "name": "DamageInfoType_Explosion_Projectile_CyborgVoxEngine_Rockets",
                     "_idx": 469,
                     "_hex_id": "0x1d5"
                 },
